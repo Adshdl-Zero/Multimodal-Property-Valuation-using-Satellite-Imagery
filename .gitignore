@@ -1,0 +1,35 @@
+# ==========================
+# Ignore environment and secrets
+# ==========================
+.env
+env/
+
+# ==========================
+# Ignore images/data folder
+# ==========================
+data/images/
+
+# ==========================
+# Python bytecode
+# ==========================
+__pycache__/
+*.py[cod]
+
+# ==========================
+# Jupyter Notebook checkpoints
+# ==========================
+.ipynb_checkpoints/
+
+# ==========================
+# IDE/editor files
+# ==========================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# ==========================
+# Logs and temporary files
+# ==========================
+*.log
+*.tmp
